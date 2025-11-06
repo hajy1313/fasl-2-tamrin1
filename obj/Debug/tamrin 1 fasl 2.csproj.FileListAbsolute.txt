@@ -1,0 +1,7 @@
+C:\Users\hamzeh\Desktop\tamrin 1\tamrin 1 fasl 2\bin\Debug\tamrin 1 fasl 2.exe.config
+C:\Users\hamzeh\Desktop\tamrin 1\tamrin 1 fasl 2\bin\Debug\tamrin 1 fasl 2.exe
+C:\Users\hamzeh\Desktop\tamrin 1\tamrin 1 fasl 2\bin\Debug\tamrin 1 fasl 2.pdb
+C:\Users\hamzeh\Desktop\tamrin 1\tamrin 1 fasl 2\obj\Debug\tamrin 1 fasl 2.csproj.AssemblyReference.cache
+C:\Users\hamzeh\Desktop\tamrin 1\tamrin 1 fasl 2\obj\Debug\tamrin 1 fasl 2.csproj.CoreCompileInputs.cache
+C:\Users\hamzeh\Desktop\tamrin 1\tamrin 1 fasl 2\obj\Debug\tamrin 1 fasl 2.exe
+C:\Users\hamzeh\Desktop\tamrin 1\tamrin 1 fasl 2\obj\Debug\tamrin 1 fasl 2.pdb
